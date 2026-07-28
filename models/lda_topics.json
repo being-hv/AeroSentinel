@@ -1,0 +1,72 @@
+[
+  {
+    "topic_id": 0,
+    "keywords": [
+      "service",
+      "food",
+      "flight",
+      "slow",
+      "delayed",
+      "poor",
+      "quality",
+      "work"
+    ],
+    "recommendation": "Improve scheduling"
+  },
+  {
+    "topic_id": 1,
+    "keywords": [
+      "comfortable",
+      "seats",
+      "service",
+      "journey",
+      "friendly",
+      "baggage",
+      "boarding",
+      "wonderful"
+    ],
+    "recommendation": "Improve baggage tracking"
+  },
+  {
+    "topic_id": 2,
+    "keywords": [
+      "staff",
+      "flight",
+      "uncomfortable",
+      "process",
+      "terrible",
+      "helpful",
+      "experience",
+      "smooth"
+    ],
+    "recommendation": "Improve staff training"
+  },
+  {
+    "topic_id": 3,
+    "keywords": [
+      "good",
+      "crew",
+      "cabin",
+      "great",
+      "service",
+      "customer",
+      "excellent",
+      "respond"
+    ],
+    "recommendation": "Improve baggage tracking"
+  },
+  {
+    "topic_id": 4,
+    "keywords": [
+      "delay",
+      "meal",
+      "long",
+      "excellent",
+      "service",
+      "flight",
+      "amazing",
+      "punctual"
+    ],
+    "recommendation": "Improve scheduling"
+  }
+]

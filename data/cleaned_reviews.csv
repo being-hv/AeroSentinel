@@ -1,0 +1,30 @@
+review,rating,clean_review,Polarity,Subjectivity,Sentiment,Topic,Recommendation
+The flight was delayed for hours and the staff were rude.,2,flight delayed hours staff rude,-0.3,0.6,Negative,2,Improve staff training
+Excellent service and the cabin crew were very friendly.,5,excellent service cabin crew friendly,0.6875,0.75,Positive,3,Improve baggage tracking
+My baggage arrived late and I had to wait at the airport.,2,baggage arrived late wait airport,-0.3,0.6,Negative,3,Improve baggage tracking
+The food was terrible and the seats were uncomfortable.,1,food terrible seats uncomfortable,-0.75,1.0,Negative,2,Improve staff training
+Great experience with helpful staff and a smooth boarding process.,5,great experience helpful staff smooth boarding process,0.6000000000000001,0.625,Positive,2,Improve staff training
+The entertainment system did not work and the flight was delayed.,2,entertainment system work flight delayed,0.0,0.0,Neutral,0,Improve scheduling
+Very polite crew and good overall experience.,4,polite crew good overall experience,0.35,0.30000000000000004,Positive,3,Improve baggage tracking
+The plane was dirty and the restroom was unpleasant.,1,plane dirty restroom unpleasant,-0.625,0.875,Negative,3,Improve baggage tracking
+I loved the comfortable seats and the friendly service.,5,loved comfortable seats friendly service,0.4916666666666667,0.7000000000000001,Positive,1,Improve baggage tracking
+The check-in process was slow and the staff seemed stressed.,2,check process slow staff seemed stressed,-0.30000000000000004,0.39999999999999997,Negative,2,Improve staff training
+Amazing punctual flight and excellent meal service.,4,amazing punctual flight excellent meal service,0.8,0.95,Positive,4,Improve scheduling
+My luggage was lost and customer service took too long to respond.,1,luggage lost customer service took long respond,-0.05,0.4,Neutral,3,Improve baggage tracking
+The cabin was clean and the crew were attentive.,4,cabin clean crew attentive,0.38333333333333336,0.8,Positive,1,Improve baggage tracking
+I was disappointed by the long delay and poor communication.,1,disappointed long delay poor communication,-0.4000000000000001,0.5833333333333334,Negative,4,Improve scheduling
+Wonderful journey with efficient boarding and kind staff.,5,wonderful journey efficient boarding kind staff,0.8,0.95,Positive,1,Improve baggage tracking
+The seat was cramped and the flight was uncomfortable.,2,seat cramped flight uncomfortable,-0.5,1.0,Negative,2,Improve staff training
+Food quality was poor and the service was slow.,2,food quality poor service slow,-0.35000000000000003,0.5,Negative,0,Improve scheduling
+Professional staff and good value for money.,4,professional staff good value money,0.39999999999999997,0.35000000000000003,Positive,3,Improve baggage tracking
+The baggage handling was awful and I missed my connection.,1,baggage handling awful missed connection,-1.0,1.0,Negative,1,Improve baggage tracking
+Excellent punctuality and helpful employees.,5,excellent punctuality helpful employees,1.0,1.0,Positive,3,Improve baggage tracking
+The flight was uncomfortable and the meal was cold.,2,flight uncomfortable meal cold,-0.55,1.0,Negative,2,Improve staff training
+Staff were friendly but the delay ruined the trip.,3,staff friendly delay ruined trip,0.375,0.5,Positive,2,Improve staff training
+I had a pleasant flight with great customer care.,4,pleasant flight great customer care,0.7666666666666667,0.8583333333333334,Positive,3,Improve baggage tracking
+Terrible service and the aircraft smelled bad.,1,terrible service aircraft smelled bad,-0.8499999999999999,0.8333333333333333,Negative,2,Improve staff training
+The seats were comfortable and the journey was smooth.,4,seats comfortable journey smooth,0.4,0.65,Positive,1,Improve baggage tracking
+The delay caused me to miss an important meeting.,1,delay caused miss important meeting,0.4,1.0,Positive,4,Improve scheduling
+"Very good service, I would fly again.",5,good service would fly,0.75,0.75,Positive,1,Improve baggage tracking
+The food was bland and the staff were inattentive.,2,food bland staff inattentive,-0.16666666666666666,0.8333333333333334,Negative,4,Improve scheduling
+Great cleanliness and a very comfortable cabin.,4,great cleanliness comfortable cabin,0.6000000000000001,0.775,Positive,3,Improve baggage tracking
